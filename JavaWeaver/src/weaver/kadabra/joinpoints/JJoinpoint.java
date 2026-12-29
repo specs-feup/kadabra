@@ -87,7 +87,7 @@ public class JJoinpoint<Self extends JJoinpoint<Self>> extends AJoinpoint<Self> 
     }
 
     @Override
-    public boolean getEqualsImpl(Self jp) {
+    public boolean getEqualsImpl(AJoinpoint<?> jp) {
         if (!(jp instanceof AJoinpoint<?>)) {
             return false;
         }

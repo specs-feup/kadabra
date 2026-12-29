@@ -212,6 +212,7 @@ export class Joinpoint extends LaraJoinPoint {
    * Copies the node and returns the copy
    */
   copy(): Joinpoint { return wrapJoinPoint(this._javaObject.copy()); }
+  equals(jp: Joinpoint): boolean { return wrapJoinPoint(this._javaObject.equals(unwrapJoinPoint(jp))); }
   getAncestor(type: string): Joinpoint { return wrapJoinPoint(this._javaObject.getAncestor(unwrapJoinPoint(type))); }
   /**
    * True if this node has the given modifier

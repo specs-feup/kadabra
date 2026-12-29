@@ -11,6 +11,7 @@ on:
       - master
       - staging
       - multi-weaver
+      - lara-4
 
   push:
     branches:
